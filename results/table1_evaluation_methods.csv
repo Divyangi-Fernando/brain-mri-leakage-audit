@@ -1,0 +1,7 @@
+﻿Evaluation method,Test images,Accuracy (%)
+Original test set,"1,600",94.2 ± 0.8
+Strict matches removed,"1,230",92.9 ± 0.7
+Matches removed (distance ≤ 2),"1,095",92.3 ± 0.6
+Strict matches only,370,98.5 ± 1.2
+Random 80/20 split,"≈1,440",96.6 ± 1.1
+Grouped split,"≈1,434",93.1 ± 3.1

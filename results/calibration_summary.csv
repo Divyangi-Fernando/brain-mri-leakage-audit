@@ -1,0 +1,6 @@
+,n,n,acc,acc,mean_conf,mean_conf,ece,ece,conf_when_wrong,conf_when_wrong
+,mean,std,mean,std,mean,std,mean,std,mean,std
+subset,,,,,,,,,,
+all,1600.0,0.0,0.942,0.008,0.979,0.002,0.04,0.007,0.856,0.02
+no_strict_twins,1230.0,0.0,0.929,0.007,0.976,0.002,0.049,0.007,0.857,0.018
+strict_twins,370.0,0.0,0.985,0.012,0.992,0.004,0.012,0.011,0.829,0.125

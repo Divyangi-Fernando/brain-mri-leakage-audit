@@ -1,0 +1,5 @@
+,n_test,n_test,share_with_twin,share_with_twin,acc,acc,acc_with_twin,acc_with_twin,acc_without_twin,acc_without_twin,rec_glioma,rec_glioma,rec_meningioma,rec_meningioma,rec_notumor,rec_notumor,rec_pituitary,rec_pituitary
+,mean,std,mean,std,mean,std,mean,std,mean,std,mean,std,mean,std,mean,std,mean,std
+protocol,,,,,,,,,,,,,,,,,,
+grouped,1433.667,15.695,0.0,0.0,0.931,0.031,,,0.931,0.031,0.884,0.06,0.918,0.056,0.978,0.02,0.949,0.064
+random,1440.0,0.0,0.286,0.008,0.966,0.011,0.981,0.003,0.96,0.016,0.968,0.017,0.959,0.015,0.979,0.014,0.958,0.065

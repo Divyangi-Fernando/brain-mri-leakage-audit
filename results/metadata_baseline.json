@@ -1,0 +1,42 @@
+{
+ "accuracy": 0.513125,
+ "labels": [
+  "glioma",
+  "meningioma",
+  "notumor",
+  "pituitary"
+ ],
+ "confusion_matrix_rows_true": [
+  [
+   324,
+   30,
+   43,
+   3
+  ],
+  [
+   283,
+   92,
+   24,
+   1
+  ],
+  [
+   3,
+   0,
+   397,
+   0
+  ],
+  [
+   392,
+   0,
+   0,
+   8
+  ]
+ ],
+ "features": [
+  "width",
+  "height",
+  "aspect",
+  "area",
+  "is512"
+ ]
+}

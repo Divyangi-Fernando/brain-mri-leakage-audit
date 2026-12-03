@@ -1,0 +1,7 @@
+,n,n,acc,acc,rec_glioma,rec_glioma,rec_meningioma,rec_meningioma,rec_notumor,rec_notumor,rec_pituitary,rec_pituitary
+,mean,std,mean,std,mean,std,mean,std,mean,std,mean,std
+subset,,,,,,,,,,,,
+1_all_test,1600.0,0.0,0.942,0.008,0.829,0.015,0.961,0.023,0.985,0.024,0.993,0.012
+2_no_embedding_twins,248.0,0.0,0.742,0.022,0.651,0.036,0.935,0.063,,,0.955,0.079
+3_embedding_twins_only,1352.0,0.0,0.979,0.005,0.961,0.0,0.965,0.016,0.985,0.024,0.996,0.008
+4_neither_embedding_nor_hash_twin,242.0,0.0,0.736,0.023,0.643,0.037,0.935,0.063,,,0.95,0.087

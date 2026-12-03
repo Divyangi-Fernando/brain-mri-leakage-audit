@@ -1,0 +1,223 @@
+{
+ "copy_similarity_quantiles": {
+  "0": 0.8506417870521545,
+  "1": 0.8870052695274353,
+  "5": 0.9023829698562622,
+  "25": 0.9255214333534241,
+  "50": 0.9396443963050842
+ },
+ "threshold_table": [
+  {
+   "threshold": 0.8,
+   "n_flagged": 1600,
+   "class_mismatch_rate": 0.063125
+  },
+  {
+   "threshold": 0.805,
+   "n_flagged": 1600,
+   "class_mismatch_rate": 0.063125
+  },
+  {
+   "threshold": 0.81,
+   "n_flagged": 1600,
+   "class_mismatch_rate": 0.063125
+  },
+  {
+   "threshold": 0.815,
+   "n_flagged": 1599,
+   "class_mismatch_rate": 0.06316447779862414
+  },
+  {
+   "threshold": 0.82,
+   "n_flagged": 1598,
+   "class_mismatch_rate": 0.0625782227784731
+  },
+  {
+   "threshold": 0.825,
+   "n_flagged": 1598,
+   "class_mismatch_rate": 0.0625782227784731
+  },
+  {
+   "threshold": 0.83,
+   "n_flagged": 1598,
+   "class_mismatch_rate": 0.0625782227784731
+  },
+  {
+   "threshold": 0.835,
+   "n_flagged": 1598,
+   "class_mismatch_rate": 0.0625782227784731
+  },
+  {
+   "threshold": 0.84,
+   "n_flagged": 1596,
+   "class_mismatch_rate": 0.06203007518796992
+  },
+  {
+   "threshold": 0.845,
+   "n_flagged": 1594,
+   "class_mismatch_rate": 0.062107904642409034
+  },
+  {
+   "threshold": 0.85,
+   "n_flagged": 1593,
+   "class_mismatch_rate": 0.062146892655367235
+  },
+  {
+   "threshold": 0.855,
+   "n_flagged": 1592,
+   "class_mismatch_rate": 0.06155778894472362
+  },
+  {
+   "threshold": 0.86,
+   "n_flagged": 1587,
+   "class_mismatch_rate": 0.06175173282923756
+  },
+  {
+   "threshold": 0.865,
+   "n_flagged": 1580,
+   "class_mismatch_rate": 0.05822784810126582
+  },
+  {
+   "threshold": 0.87,
+   "n_flagged": 1574,
+   "class_mismatch_rate": 0.056543837357052096
+  },
+  {
+   "threshold": 0.875,
+   "n_flagged": 1568,
+   "class_mismatch_rate": 0.05548469387755102
+  },
+  {
+   "threshold": 0.88,
+   "n_flagged": 1558,
+   "class_mismatch_rate": 0.051347881899871634
+  },
+  {
+   "threshold": 0.885,
+   "n_flagged": 1553,
+   "class_mismatch_rate": 0.050225370251126854
+  },
+  {
+   "threshold": 0.89,
+   "n_flagged": 1537,
+   "class_mismatch_rate": 0.04229017566688354
+  },
+  {
+   "threshold": 0.895,
+   "n_flagged": 1525,
+   "class_mismatch_rate": 0.04
+  },
+  {
+   "threshold": 0.9,
+   "n_flagged": 1516,
+   "class_mismatch_rate": 0.036279683377308705
+  },
+  {
+   "threshold": 0.905,
+   "n_flagged": 1500,
+   "class_mismatch_rate": 0.032
+  },
+  {
+   "threshold": 0.91,
+   "n_flagged": 1479,
+   "class_mismatch_rate": 0.027721433400946585
+  },
+  {
+   "threshold": 0.915,
+   "n_flagged": 1458,
+   "class_mismatch_rate": 0.02263374485596708
+  },
+  {
+   "threshold": 0.92,
+   "n_flagged": 1427,
+   "class_mismatch_rate": 0.01751927119831815
+  },
+  {
+   "threshold": 0.925,
+   "n_flagged": 1389,
+   "class_mismatch_rate": 0.010079193664506839
+  },
+  {
+   "threshold": 0.93,
+   "n_flagged": 1352,
+   "class_mismatch_rate": 0.008136094674556213
+  },
+  {
+   "threshold": 0.935,
+   "n_flagged": 1303,
+   "class_mismatch_rate": 0.006907137375287797
+  },
+  {
+   "threshold": 0.94,
+   "n_flagged": 1259,
+   "class_mismatch_rate": 0.006354249404289118
+  },
+  {
+   "threshold": 0.945,
+   "n_flagged": 1191,
+   "class_mismatch_rate": 0.005037783375314861
+  },
+  {
+   "threshold": 0.95,
+   "n_flagged": 1108,
+   "class_mismatch_rate": 0.005415162454873646
+  },
+  {
+   "threshold": 0.955,
+   "n_flagged": 1023,
+   "class_mismatch_rate": 0.005865102639296188
+  },
+  {
+   "threshold": 0.96,
+   "n_flagged": 922,
+   "class_mismatch_rate": 0.006507592190889371
+  },
+  {
+   "threshold": 0.965,
+   "n_flagged": 817,
+   "class_mismatch_rate": 0.0073439412484700125
+  },
+  {
+   "threshold": 0.97,
+   "n_flagged": 706,
+   "class_mismatch_rate": 0.0084985835694051
+  },
+  {
+   "threshold": 0.975,
+   "n_flagged": 569,
+   "class_mismatch_rate": 0.01054481546572935
+  },
+  {
+   "threshold": 0.98,
+   "n_flagged": 465,
+   "class_mismatch_rate": 0.0064516129032258064
+  },
+  {
+   "threshold": 0.985,
+   "n_flagged": 406,
+   "class_mismatch_rate": 0.0049261083743842365
+  },
+  {
+   "threshold": 0.99,
+   "n_flagged": 367,
+   "class_mismatch_rate": 0.005449591280653951
+  },
+  {
+   "threshold": 0.995,
+   "n_flagged": 258,
+   "class_mismatch_rate": 0.0
+  }
+ ],
+ "cutoff_5th_pct_copies": 0.9023829698562622,
+ "cutoff_automatic": 0.93,
+ "cutoff_used": 0.93,
+ "overlap": {
+  "cutoff_used": 0.93,
+  "n_test": 1600,
+  "n_embedding_twins": 1352,
+  "n_hash_twins_dist_le_2": 505,
+  "both": 499,
+  "embedding_only": 853,
+  "hash_only": 6
+ }
+}

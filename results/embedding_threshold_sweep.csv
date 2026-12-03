@@ -1,0 +1,7 @@
+cutoff,n_flagged,share_flagged,flagged_glioma,flagged_meningioma,flagged_notumor,flagged_pituitary,both_with_hash_le2,embedding_only,hash_le2_missed,flagged_among_hash_d0,n_no_twins,acc_no_twins,acc_no_twins_std,recall_glioma_no_twins,recall_meningioma_no_twins,recall_notumor_no_twins,recall_pituitary_no_twins,n_twins_only,acc_twins_only,acc_twins_only_std
+0.93,1352,0.845,230,344,400,378,499,853,6,370,248,0.742,0.022,0.651,0.935,,0.955,1352,0.979,0.005
+0.95,1108,0.693,145,299,396,268,488,620,17,369,492,0.857,0.016,0.752,0.947,1.0,0.987,1108,0.98,0.005
+0.97,706,0.441,55,190,375,86,455,251,50,362,894,0.913,0.008,0.816,0.943,1.0,0.993,706,0.979,0.011
+0.98,465,0.291,15,123,317,10,411,54,94,349,1135,0.927,0.006,0.828,0.952,0.988,0.993,465,0.98,0.014
+0.99,367,0.229,7,103,257,0,365,2,140,323,1233,0.931,0.006,0.831,0.952,0.991,0.993,367,0.978,0.019
+0.995,258,0.161,5,103,150,0,258,0,247,236,1342,0.934,0.007,0.827,0.952,0.987,0.993,258,0.984,0.013

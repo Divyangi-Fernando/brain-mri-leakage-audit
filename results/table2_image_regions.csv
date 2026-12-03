@@ -1,0 +1,6 @@
+﻿Experimental condition,Accuracy (%),Seeds
+Full image,93.5 ± 0.7,3
+Border blanked during testing,90.6 ± 0.6,3
+Center blanked during testing,38.6 ± 6.2,3
+Trained using borders only,56.5,1
+Trained using center only,93.4,1
